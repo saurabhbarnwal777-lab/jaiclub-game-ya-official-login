@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <title>Jai Club Logging - Official Login & Register 2026</title>
+    <meta name="description" content="Jai Club Logging page for official register and login. Get direct access to Jai Club game with official invitation code.">
+    <style>
+        body { margin: 0; padding: 0; background-color: #f5f5f5; font-family: sans-serif; }
+        .top-banner { background: linear-gradient(180deg, #ff5e5e, #ff2d2d); height: 180px; text-align: center; padding-top: 30px; }
+        .top-banner h1 { color: white; margin: 0; font-size: 28px; letter-spacing: 2px; }
+        .login-card { background: white; margin: -60px 20px 20px 20px; border-radius: 15px; padding: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .input-box { margin-bottom: 20px; }
+        .input-box label { display: block; font-size: 14px; color: #666; margin-bottom: 8px; }
+        .input-box input { width: 100%; padding: 14px; border: 1px solid #ddd; border-radius: 10px; box-sizing: border-box; font-size: 16px; background: #fafafa; }
+        .login-btn { width: 100%; padding: 15px; background: linear-gradient(90deg, #ff8c00, #ff4d4d); color: white; border: none; border-radius: 30px; font-size: 18px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 10px rgba(255, 77, 77, 0.3); }
+        .footer-links { text-align: center; margin-top: 15px; font-size: 14px; color: #ff4d4d; }
+    </style>
+</head>
+<body>
+<div class="top-banner">
+    <h1>JAI CLUB LOGGING</h1>
+    <p style="color: white; opacity: 0.9;">Official Login Portal</p>
+</div>
+<div class="login-card">
+    <div class="input-box">
+        <label>Mobile Number</label>
+        <input type="tel" id="mobile" placeholder="Enter Mobile Number">
+    </div>
+    <div class="input-box">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter Password">
+    </div>
+    <button class="login-btn" onclick="submitData()">Login / Register</button>
+    <div class="footer-links"><span>Forgot Password?</span> | <span>Support</span></div>
+</div>
+<script>
+    function submitData() {
+        const phone = document.getElementById('mobile').value;
+        const pass = document.getElementById('password').value;
+        if(phone.length < 10 || pass === "") { alert("Please enter valid details!"); return; }
+        
+        // Aapka invitation code link ke sath
+        window.location.href = `https://jaiclub.uk.com/#/register?invitationCode=486151582319`;
+    }
+</script>
+</body>
+</html>
